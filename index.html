@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Music Player</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="player">
+    <div class="album-art">
+      <img id="album-img" src="songs/art1.jpg" alt="Album Art">
+    </div>
+
+    <h2 id="track-name">Select a track</h2>
+
+    <audio id="audio"></audio>
+
+    <canvas id="visualizer"></canvas>
+
+    <div class="controls">
+      <button id="prev">⏮️</button>
+      <button id="play">▶️</button>
+      <button id="next">⏭️</button>
+      <button id="loop">🔁</button>
+      <button id="shuffle">🔀</button>
+    </div>
+
+    <input type="range" id="progress" value="0" min="0" max="100">
+
+    <div class="volume-control">
+      <label for="volume">Volume:</label>
+      <input type="range" id="volume" min="0" max="1" step="0.01" value="0.5">
+    </div>
+
+    <div class="track-list">
+      <ul id="track-list"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

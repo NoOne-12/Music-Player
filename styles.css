@@ -1,0 +1,86 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  transition: background 0.7s;
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+}
+
+.player {
+  background: #fff;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0,0,0,0.1);
+  text-align: center;
+  width: 350px;
+}
+
+.album-art img {
+  width: 200px;
+  height: 200px;
+  border-radius: 15px;
+  object-fit: cover;
+  margin-bottom: 15px;
+}
+
+h2 {
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+#visualizer {
+  width: 100%;
+  height: 80px;
+  background: #111;
+  border-radius: 10px;
+  margin-bottom: 15px;
+}
+
+.controls button {
+  padding: 10px;
+  margin: 5px;
+  font-size: 18px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  background: #3498db;
+  color: white;
+  transition: 0.3s;
+}
+
+.controls button:hover { background: #2980b9; }
+
+#progress {
+  width: 100%;
+  margin: 10px 0;
+  accent-color: #3498db;
+}
+
+.volume-control {
+  margin-bottom: 15px;
+}
+
+.track-list {
+  margin-top: 10px;
+  text-align: left;
+  max-height: 150px;
+  overflow-y: auto;
+}
+
+.track-list li {
+  padding: 8px;
+  cursor: pointer;
+  border-bottom: 1px solid #eee;
+}
+
+.track-list li:hover {
+  background: #f0f0f0;
+}
